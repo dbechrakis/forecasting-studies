@@ -32,16 +32,16 @@ Apple over 2,705 trading days, then 20 large US stocks.
 ### Live track record
 
 <!-- live-track-record:start -->
-Live GARCH-conformal forecasts issued since 2026-10-08: 39 origins, 208 intervals scored so far (latest outcome 2026-12-28). Updated automatically before the next US open. 17 sessions in that time have no forecast, because the scheduled run came too late. They are not filled in afterwards.
+Live GARCH-conformal forecasts issued since 2026-10-08: 40 origins, 214 intervals scored so far (latest outcome 2026-12-29). Updated automatically before the next US open. 17 sessions in that time have no forecast, because the scheduled run came too late. They are not filled in afterwards.
 
 | Horizon | Level | Scored | Live coverage (95% interval) | Backtest coverage |
 |---:|---:|---:|---|---:|
-| 1d | 80% | 38 | 81.6% (67% to 91%) | 80.3% |
-| 1d | 95% | 38 | 97.4% (87% to 100%) | 94.6% |
-| 5d | 80% | 35 | 91.4% (78% to 97%) | 79.5% |
-| 5d | 95% | 35 | 100.0% (90% to 100%) | 94.7% |
-| 21d | 80% | 31 | 96.8% (84% to 99%) | 78.9% |
-| 21d | 95% | 31 | 100.0% (89% to 100%) | 94.7% |
+| 1d | 80% | 39 | 82.1% (67% to 91%) | 80.3% |
+| 1d | 95% | 39 | 97.4% (87% to 100%) | 94.6% |
+| 5d | 80% | 36 | 91.7% (78% to 97%) | 79.5% |
+| 5d | 95% | 36 | 100.0% (90% to 100%) | 94.7% |
+| 21d | 80% | 32 | 96.9% (84% to 99%) | 78.9% |
+| 21d | 95% | 32 | 100.0% (89% to 100%) | 94.7% |
 
 Overlapping multi-day intervals are not independent, so the 5- and 21-day intervals are optimistic. A live coverage far outside its interval is a reason to look, not proof of a miscalibrated method.
 <!-- live-track-record:end -->
