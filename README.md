@@ -32,12 +32,12 @@ Apple over 2,705 trading days, then 20 large US stocks.
 ### Live track record
 
 <!-- live-track-record:start -->
-Live GARCH-conformal forecasts issued since 2026-10-08: 40 origins, 214 intervals scored so far (latest outcome 2026-12-29). Updated automatically before the next US open. 17 sessions in that time have no forecast, because the scheduled run came too late. They are not filled in afterwards.
+Live GARCH-conformal forecasts issued since 2026-10-08: 41 origins, 216 intervals scored so far (latest outcome 2026-12-30). Updated automatically before the next US open. 17 sessions in that time have no forecast, because the scheduled run came too late. They are not filled in afterwards.
 
 | Horizon | Level | Scored | Live coverage (95% interval) | Backtest coverage |
 |---:|---:|---:|---|---:|
-| 1d | 80% | 39 | 82.1% (67% to 91%) | 80.3% |
-| 1d | 95% | 39 | 97.4% (87% to 100%) | 94.6% |
+| 1d | 80% | 40 | 82.5% (68% to 91%) | 80.3% |
+| 1d | 95% | 40 | 97.5% (87% to 100%) | 94.6% |
 | 5d | 80% | 36 | 91.7% (78% to 97%) | 79.5% |
 | 5d | 95% | 36 | 100.0% (90% to 100%) | 94.7% |
 | 21d | 80% | 32 | 96.9% (84% to 99%) | 78.9% |
